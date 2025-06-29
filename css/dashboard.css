@@ -1,0 +1,210 @@
+/* Basic reset and global styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e6f0ff; /* Light blue background */
+}
+
+/* Header styles */
+header {
+    background-color: #1a3d7c; /* Dark blue */
+    color: #f0f4ff;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 8px rgba(26, 61, 124, 0.7);
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+}
+
+header h2 {
+    margin: 0;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: #f0f4ff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.navbar ul li a:hover {
+    color: #a3c1ff;
+    text-decoration: underline;
+}
+
+/* Dashboard container */
+.dashboard-container {
+    display: flex;
+    margin: 30px 20px;
+}
+
+/* Sidebar styles */
+.dashboard-sidebar {
+    width: 280px; /* Slightly wider */
+    background-color: #2a4d99; /* Medium blue */
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(42, 77, 153, 0.3);
+    margin-right: 25px;
+    color: #e6ecff;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.dashboard-sidebar ul {
+    list-style: none;
+}
+
+.dashboard-sidebar ul li {
+    margin-bottom: 18px;
+}
+
+.dashboard-sidebar ul li a {
+    text-decoration: none;
+    color: #e6ecff;
+    font-weight: 600;
+    font-size: 17px;
+    display: block;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dashboard-sidebar ul li a:hover {
+    background-color: #a3c1ff;
+    color: #1a3d7c;
+}
+
+/* Content area styles */
+.dashboard-content {
+    flex: 1;
+    background-color: #f9fbff; /* Very light blue */
+    padding: 30px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(26, 61, 124, 0.15);
+}
+
+/* Tile container */
+.tiles-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 25px;
+}
+
+/* Tile styles */
+.tile {
+    background-color: #ffffff;
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(26, 61, 124, 0.1);
+    text-align: center;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    cursor: default;
+}
+
+.tile h4 {
+    margin-bottom: 15px;
+    color: #1a3d7c;
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.03em;
+}
+
+.tile p {
+    font-size: 17px;
+    color: #4a4a4a;
+    line-height: 1.4;
+}
+
+.tile:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(26, 61, 124, 0.25);
+}
+
+/* Tile for reports */
+.tile ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.tile ul li {
+    margin-bottom: 10px;
+    color: #555a7a;
+    font-weight: 600;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.tile ul li:hover {
+    color: #1a3d7c;
+    text-decoration: underline;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .dashboard-container {
+        flex-direction: column;
+    }
+
+    .dashboard-sidebar {
+        width: 100%;
+        margin-right: 0;
+        display: none; /* Hide sidebar by default on mobile */
+        padding: 15px 10px;
+        border-radius: 0;
+        box-shadow: none;
+    }
+
+    .dashboard-sidebar.active {
+        display: block; /* Show sidebar when active */
+        box-shadow: 0 6px 15px rgba(42, 77, 153, 0.3);
+        border-radius: 12px;
+    }
+
+    .tiles-container {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar ul {
+        display: none; /* Hide navbar links on small screens */
+    }
+
+    /* Sidebar toggle visibility for mobile */
+    .sidebar-toggle {
+        display: block;
+        background: none;
+        border: none;
+        color: #f0f4ff;
+        font-size: 28px;
+        cursor: pointer;
+        transition: color 0.3s ease;
+    }
+
+    .sidebar-toggle:hover {
+        color: #a3c1ff;
+    }
+}
