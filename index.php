@@ -22,7 +22,8 @@ echo '<!DOCTYPE html>
             <a href="index.php" class="active">Home</a>
             <a href="login.php">Login</a>
             <a href="signup.php">Signup</a>
-            
+            <a href="aichatbot.php">AI Chatbot</a>
+            <a href="ai-agent.php">AI Agent</a>
         </nav>
     </header>
 

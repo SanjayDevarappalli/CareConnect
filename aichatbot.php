@@ -23,6 +23,7 @@ include 'db.php';
          <a href="login.php">Login</a>
         <a href="signup.php">Signup</a>
         <a href="aichatbot.php" class="active">AI Chatbot</a>
+        <a href="ai-agent.php">AI Agent</a>
     </nav>
 </header>
 
